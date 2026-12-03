@@ -4,6 +4,8 @@ Test what Copilot says about your Power BI semantic model before your users find
 
 Everything here uses a small fictional dataset (Northstar Systems). Swap in your own model, your own warehouse tables and your own business owner.
 
+Companion video: [How to Test Power BI Copilot (Before It Gives the Wrong Number)](https://www.youtube.com/watch?v=RMGTBi7w5w0), an 8-minute animated walkthrough of the same test.
+
 ## Why this exists
 
 Power BI semantic models in Copilot are now generally available, and the Fabric IQ connectors for other assistants are in preview ([Microsoft Ignite 2026 Book of News](https://news.microsoft.com/events/ignite/2026/book-of-news/); status tally in [Office Watch, 18 Nov 2026](https://office-watch.com/2026/microsoft-ignite-2026-ready-today/)). That means people will type "what was revenue in October?" at a model that was built for report authors. The model can return a valid number for the wrong definition, and nobody in the chat can tell. Teams switch it on, try three questions, see plausible numbers and call it tested. A golden question set fixes that: the business writes the questions, someone computes the answers independently in SQL, and Copilot gets scored against them before the rollout, again after every model change, and again after every Prep for AI change.
