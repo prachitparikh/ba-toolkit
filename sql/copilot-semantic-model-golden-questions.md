@@ -10,6 +10,8 @@ Companion video: [How to Test Power BI Copilot (Before It Gives the Wrong Number
 
 Power BI semantic models in Copilot are now generally available, and the Fabric IQ connectors for other assistants are in preview ([Microsoft Ignite 2026 Book of News](https://news.microsoft.com/events/ignite/2026/book-of-news/); status tally in [Office Watch, 18 Nov 2026](https://office-watch.com/2026/microsoft-ignite-2026-ready-today/)). That means people will type "what was revenue in October?" at a model that was built for report authors. The model can return a valid number for the wrong definition, and nobody in the chat can tell. Teams switch it on, try three questions, see plausible numbers and call it tested. A golden question set fixes that: the business writes the questions, someone computes the answers independently in SQL, and Copilot gets scored against them before the rollout, again after every model change, and again after every Prep for AI change.
 
+**Update, 7 December 2026:** Microsoft is retiring the standalone Power BI Copilot on 15 January 2027 in favour of Microsoft Copilot in Power BI and Fabric (preview). From 18 December 2026 the new Copilot is on by default and the standalone one is off, unless your admin already set either tenant setting. Copilot inside Power BI reports isn't affected. The "Approved for Copilot" model setting is going away too (date still to come); Microsoft points to the "Copilot and Microsoft's MCP tools" model setting instead ([Microsoft, 7 Dec 2026](https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/retiring-standalone-power-bi-copilot-in-favor-of-microsoft-copilot-preview/5454486)). If you ran this set in the standalone Copilot, run it again in Microsoft Copilot, because that's where your users will be asking.
+
 ## What's in the pack
 
 | Part | What it's for |
@@ -303,10 +305,11 @@ Semantic model:            Northstar Sales (fictional)        Version / last ref
 Golden question file:      copilot-semantic-model-golden-questions.csv, 12 questions, version 1
 Signed definitions:        revenue = net of discount, Completed, ship date; FY starts 1 July
 Pass bar (written __/__):  all high-severity pass 3/3; 90%+ of the rest pass; no Unstable on money
-Where tested:              [ ] Copilot in Power BI  [ ] Microsoft 365 Copilot  [ ] other: ______
+Where tested:              [ ] Copilot in a Power BI report  [ ] Microsoft Copilot in Power BI and Fabric
+                           [ ] Microsoft 365 Copilot  [ ] other: ______
 Results:                   ___ pass / ___ fail;  high-severity fails: ___;  unstable: ___
 Open fixes:                F__ ...
-Rerun trigger:             any model change, Prep for AI change or platform setting change
+Rerun trigger:             any model change, Prep for AI change, platform setting change or Copilot experience change
 Business owner:            ______________   Date: ________
 BA:                        ______________   Date: ________
 ```
