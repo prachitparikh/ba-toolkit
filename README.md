@@ -9,7 +9,7 @@ I'm [Prachit Parikh](https://prachitparikh.github.io/), a business analyst. I bu
 | File | Use it for |
 |---|---|
 | [`templates/acceptance-criteria-template.md`](templates/acceptance-criteria-template.md) | Writing acceptance criteria testers can't misread: five checks, vague-word swaps, Given/When/Then with real data, unhappy paths, IDs linked to tests |
-| [`templates/uat-plan-template.md`](templates/uat-plan-template.md) | Planning user acceptance testing: scope, entry and exit criteria, roles, schedule, defect rules, sign-off |
+| [`templates/uat-plan-template.md`](templates/uat-plan-template.md) | Planning user acceptance testing: scope, entry and exit criteria, roles, schedule, defect rules, sign-off. Test data for UAT, one row per cell: [Test Data with AI: 500 Rows, Zero Bugs Found](https://www.youtube.com/watch?v=gnt9MADFYLw) |
 | [`templates/data-mapping-template.csv`](templates/data-mapping-template.csv) | Field-by-field source-to-target mapping for migrations and integrations |
 | [`templates/traceability-matrix-template.csv`](templates/traceability-matrix-template.csv) | Linking every requirement to its design, test cases, defects and sign-off |
 | [`sql/data-validation-checks.sql`](sql/data-validation-checks.sql) | Seven SQL checks to run before anyone trusts a report or signs UAT |
@@ -23,11 +23,13 @@ I'm [Prachit Parikh](https://prachitparikh.github.io/), a business analyst. I bu
 | [`templates/ai-data-dictionary-evidence-first.md`](templates/ai-data-dictionary-evidence-first.md) | Drafting a data dictionary with AI without trusting column names: template with Evidence and Test columns, a profiling query, a prompt that cites the profile, definitions turned into SQL checks, a blind test and owner sign-off. Video: [How to Create a Data Dictionary with AI](https://www.youtube.com/watch?v=RM8JN8GACQY) |
 | [`templates/process-map-from-interview-variant-check.md`](templates/process-map-from-interview-variant-check.md) | Process mapping with AI, checked against the event log: a prompt that drafts the map as Mermaid text and lists what the interview didn't say, a variant query (Postgres, SQLite, Snowflake, Oracle, SQL Server), an overlay prompt, a workshop question list and a five-case walkthrough |
 | [`sql/copilot-semantic-model-golden-questions.md`](sql/copilot-semantic-model-golden-questions.md) | Testing Copilot on a Power BI semantic model before users do: pre-flight checklist, eight trap types, a golden question [CSV](sql/copilot-semantic-model-golden-questions.csv), expected answers in SQL on a fictional Northstar schema, a scoring sheet that fails lucky answers, a Prep for AI fix log and sign-off. Walkthrough video: [How to Test Power BI Copilot](https://www.youtube.com/watch?v=RMGTBi7w5w0) |
+| [`tools/requirements-ambiguity-checker/`](tools/requirements-ambiguity-checker/) | A free, offline page that flags ten ambiguity patterns in requirements and acceptance criteria (vague words, escape clauses, weak verbs, and/or, unclear boundaries, times without a zone, absolutes, comparisons with no baseline, missing actors, several obligations in one line), gives the question to ask for each, and exports them as CSV. [Open it](https://prachitparikh.github.io/tools/requirements-ambiguity-checker.html) |
 
 ## PDF versions
 
 Prefer something you can print or hand to a stakeholder? Formatted PDFs of the main templates:
 
+- [Requirements Ambiguity Checker guide (PDF)](pdf/prachit-parikh-requirements-ambiguity-checker.pdf)
 - [Copilot semantic model golden questions (PDF)](pdf/prachit-parikh-copilot-semantic-model-golden-questions.pdf)
 - [Process map from an interview, checked against the event log (PDF)](pdf/prachit-parikh-process-map-variant-check.pdf)
 - [AI data dictionary, evidence first (PDF)](pdf/prachit-parikh-ai-data-dictionary-evidence-first.pdf)
@@ -61,6 +63,7 @@ The same PDFs are on [my website](https://prachitparikh.github.io/#toolkit). New
 - **AI data dictionary, evidence first:** an AI drafting a data dictionary reads column names, and column names drift away from the data. Every definition points at evidence from a profile, becomes a one-line SQL check, and is signed by a named owner. The blind test (rename the columns col_1, col_2 and ask again) shows where the name is the suspect.
 - **Process map from an interview, checked against the event log:** the interview gives you the process people remember; the event log gives you the process they run. Draft the map with AI as Mermaid text, run one variant query to see every real path with counts, and turn every gap into a question for the process owner. On the fictional Northstar log, the interview map matched 41% of invoices.
 - **Copilot semantic model golden questions:** a right number with no stated definition is a fail. On the fictional Northstar data, "revenue in October" has three defensible SQL answers (21,100, 14,720 and 13,220); only one is what finance reports, and the person reading a chat answer can't tell which one they got. Background: [Test Copilot on your Power BI semantic model before your users do](https://dev.to/prachitparikh/test-copilot-on-your-power-bi-semantic-model-before-your-users-do-golden-questions-with-sql-answers-2gfe) (Dev.to). Walkthrough: [How to Test Power BI Copilot (Before It Gives the Wrong Number)](https://www.youtube.com/watch?v=RMGTBi7w5w0).
+- **Requirements Ambiguity Checker:** reviews hunt for "easy" and "fast", but on 625 real requirements those words showed up in about 1 in 10. Bundled obligations, missing actors, absolute words and edges nobody defined were far more common. The checker finds all ten patterns and hands you the question that settles each. Background: [Ambiguous requirements examples: I checked 625 real ones](https://prachitparikh-ba.blogspot.com/2026/12/ambiguous-requirements-examples.html) (Blogger).
 
 ## Contributing
 
