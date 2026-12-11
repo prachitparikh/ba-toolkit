@@ -4,6 +4,8 @@
 
 Companion video: [Write the "Never" Rules: Guardrail Requirements for AI Agents](https://www.youtube.com/watch?v=QF16ElYV52E)
 
+Related: this page holds the never-rules and the permission matrix. For the conditional rules next to them ("refunds over $200 need manager approval"), there's a rule card with test cases in [AI agent business rules after AWS Greenlight](https://medium.com/@prachit.parikh/ai-agent-business-rules-prachit-parikh-536ad4d6ba89).
+
 Example used below: a fictional company, Northstar Systems, and its refund agent.
 
 ---
