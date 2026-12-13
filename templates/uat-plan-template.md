@@ -32,6 +32,8 @@
 - [ ] Testers have access and have completed a 30-minute walkthrough
 - [ ] Data validation checks run and passed (see `sql/data-validation-checks.sql`)
 
+> Related: if the UAT environment is a masked copy of production, check which of your tests the masking still supports before UAT starts: [UAT test data from masked production copies: which checks still work](https://prachitparikhblog.wordpress.com/2026/12/13/uat-test-data/).
+
 ## 4. Exit criteria (UAT is done only when all are true)
 - [ ] 100% of in-scope test cases executed
 - [ ] At least [95]% passed; every failure has a logged defect
